@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guide Prompts Veo3</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background: #0d47a1;
+      color: #fff;
+      padding: 1.5rem;
+      text-align: center;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    h2 {
+      color: #0d47a1;
+      margin-top: 2rem;
+    }
+
+    .video-container {
+      position: relative;
+      padding-bottom: 56.25%; /* ratio 16:9 */
+      height: 0;
+      overflow: hidden;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+      margin: 2rem 0;
+    }
+
+    .video-container iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+      border-radius: 15px;
+    }
+
+    ul, ol {
+      margin: 1rem 0;
+      padding-left: 1.5rem;
+    }
+
+    .rules {
+      background: #fff3f3;
+      border-left: 6px solid #e53935;
+      padding: 1rem;
+      border-radius: 10px;
+    }
+
+    .tips {
+      background: #e3f2fd;
+      border-left: 6px solid #1976d2;
+      padding: 1rem;
+      border-radius: 10px;
+    }
+
+    footer {
+      text-align: center;
+      background: #0d47a1;
+      color: #fff;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+
+    /* --- Responsive --- */
+    @media (max-width: 768px) {
+      header, footer {
+        padding: 1rem;
+        font-size: 0.95rem;
+      }
+
+      main {
+        margin: 1rem auto;
+        padding: 0 0.5rem;
+      }
+
+      h2 {
+        font-size: 1.2rem;
+      }
+
+      pre {
+        font-size: 0.85rem;
+        white-space: pre-wrap; /* pour éviter le débordement sur mobile */
+        word-wrap: break-word;
+      }
+
+      ul, ol {
+        padding-left: 1.2rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 1.4rem;
+      }
+      h2 {
+        font-size: 1rem;
+      }
+      p, li {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🚀 Guide Prompts Veo3</h1>
+  </header>
+
+  <main>
+    <section class="rules">
+      <h2>🚫 Interdits pour mes prompts Veo3</h2>
+      <ul>
+        <li>❌ Ne pas générer de vidéos avec des enfants</li>
+        <li>❌ Ne pas utiliser de grandes personnalités ou célébrités</li>
+        <li>❌ Ne pas générer de contenu pornographique ou sexuel</li>
+        <li>⚠️ Ne pas créer des prompts trop longs ou trop complexes</li>
+      </ul>
+    </section>
+
+    <section class="tips">
+      <h2>✅ Ce que tu peux faire avec Veo3 (et c’est illimité)</h2>
+      <ul>
+        <li>Tu peux créer plus de 4 vidéos par jour</li>
+        <li>Tu n’as pas besoin d’abonnement ni de carte</li>
+        <li>Tu peux générer des vidéos professionnelles si tu suis la bonne structure simple</li>
+      </ul>
+
+      <h2>💡 Conseils pour réussir tes prompts facilement</h2>
+      <ol>
+        <li>Reste dans les thèmes neutres ou adultes normaux (vie quotidienne, motivation, publicité, etc.)</li>
+        <li>Utilise toujours ton squelette en 3 parties :
+          <ul>
+            <li>Visual description (English)</li>
+            <li>Dialogue (en français, peu de ponctuation)</li>
+            <li>Voice & emotion (langue + ton)</li>
+          </ul>
+        </li>
+        <li>Ne cherche pas des phrases compliquées : <em>“He walks in the street, looking tired”</em> ➜ ça suffit</li>
+        <li>Limite le dialogue : max 2 lignes par séquence</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>❗ Prompt rules</h2>
+      <p>No children, no famous people, no sexual, short sentences, low punctuation</p>
+    </section>
+
+    <section>
+      <h2>📌 Exemple de prompt</h2>
+      <p><strong>Lamburgini</strong></p>
+      <pre>
+Visual description (English):
+An 8-second video featuring a stylized Lamborghini mascot running towards the camera. As it runs, it begins a dynamic, high-tech transformation sequence, visually similar to the 'Transformers' style, where mechanical parts shift and reconfigure. The mascot transforms into a detailed, brand new Lamborghini model, completing the transformation as it comes to a stop in the foreground.
+
+French dialogue:
+Mascotte Lamborghini : "Regarde cette transformation !"
+Narrateur : "Un nouveau modèle. Une nouvelle ère."
+
+Voice & emotion:
+
+Mascotte Lamborghini: Surprised and excited, with a tone of amazement as it watches the transformation.
+
+Narrator: Calm, mysterious, and authoritative, adding a sense of anticipation to the reveal of the new car.
+      </pre>
+      <p><em>généré sur mon site veo3 app</em></p>
+    </section>
+
+    <section>
+      <h2>🎥 Vidéo: résultat</h2>
+      <p>Regardez!:</p>
+      <div class="video-container">
+        <iframe src="https://www.youtube.com/embed/OGrb3KZMJAo?si=A9OO2D2AOLhW_yit?vq=hd1080"
+                title="Tutoriel Prompts Veo3"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 - Guide Veo3 | DigitalMind Services Pro</p>
+  </footer>
+</body>
+</html>
